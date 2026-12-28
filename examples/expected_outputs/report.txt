@@ -1,0 +1,41 @@
+Paired policy check | SYNTHETIC
+===============================
+
+Plug-in vs copula | raw | SYNTHETIC / path / hajek / trajectory
+Unit: one full dgp leaf. Tool 0.1.1. See audit.json for settings and evidence gaps.
+
+Coverage
+Planned 5 | found 4 | matched 4 | excluded 1
+Matched by supplied provenance 0 | conditional 4
+
+Choice and value on matched leaves (includes conditional matches)
+Definite switches 3/4 | same 1 | unknown choice 0
+Better 1 | worse 1 | equal-value switch 1 | unresolved 0
+Better among switches 1/3 | switches with unknown benefit 0
+Switch bounds among matches: 3/4 to 3/4
+Switch bounds over the plan with conditional matches: 3/5 to 4/5
+Switch bounds over the plan using attested matches only: 0/5 to 5/5
+
+Reference value change (target minus plug-in)
+Exact subset n=4: sum 0.02, mean 0.005
+Mean gain 0.04 (n=1) | mean loss magnitude 0.02 (n=1)
+Sum bounds on 4 leaves with numeric bounds: 0.02 to 0.02
+Smallest displayed gaps: plug-in 0.04, target 0.04
+
+Sensitivity checks
+Displayed top ties 0 | order attested False
+Error radii: score 0, reference 0, loss 0
+Switches certified within 0 reference units: 1
+Displayed pool vs linked baseline: 4 comparable first choices, 1 different IDs, 1 different switch flags
+
+Interpretation
+Conditional rows assume matching unverified task fields and complete candidates.
+Confirmed means consistent with supplied declarations. Labels cannot authenticate a run.
+Values use a common reference where available. Inspect notes for missing or conflicting gold.
+Top sets, pooled diagnostics and gaps use displayed scores. Switches allow the configured errors.
+Bounds are deterministic, not confidence intervals. Leaves can be dependent.
+The whole estimation pipeline can change weights. No clinical or isolated correction effect follows.
+Check audit.json before interpreting results. No link to a published figure is assumed.
+
+Excluded leaves
+1 x Planned leaf absent

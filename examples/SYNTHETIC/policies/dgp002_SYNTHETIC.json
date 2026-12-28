@@ -1,0 +1,224 @@
+{
+  "setups": {
+    "SYNTHETIC": {
+      "policy_type": "stochastic_escalation",
+      "initial_acquire_groups": "base",
+      "rollouts": 4,
+      "n_features": 3,
+      "n_steps": 2,
+      "feature_names": [
+        "x",
+        "y",
+        "z"
+      ],
+      "feature_groups": {
+        "base": [
+          0
+        ],
+        "panel0": [
+          1
+        ],
+        "panel1": [
+          2
+        ]
+      },
+      "group_costs": {
+        "base": 0,
+        "panel0": 0,
+        "panel1": 0
+      },
+      "policies": [
+        {
+          "policy_id": 0,
+          "policy_type": "stochastic_escalation",
+          "baseline_panels": [
+            "base"
+          ],
+          "max_panels": 2,
+          "temperature": 0.5,
+          "base_rate": 0.5,
+          "n_stages": 2,
+          "stages": [
+            {
+              "panel": "panel0",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 0.0,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            },
+            {
+              "panel": "panel1",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 1.0,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "policy_id": 1,
+          "policy_type": "stochastic_escalation",
+          "baseline_panels": [
+            "base"
+          ],
+          "max_panels": 2,
+          "temperature": 0.5,
+          "base_rate": 0.5,
+          "n_stages": 2,
+          "stages": [
+            {
+              "panel": "panel0",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 0.25,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            },
+            {
+              "panel": "panel1",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 1.25,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "policy_id": 2,
+          "policy_type": "stochastic_escalation",
+          "baseline_panels": [
+            "base"
+          ],
+          "max_panels": 2,
+          "temperature": 0.5,
+          "base_rate": 0.5,
+          "n_stages": 2,
+          "stages": [
+            {
+              "panel": "panel0",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 0.5,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            },
+            {
+              "panel": "panel1",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 1.5,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "policy_id": 3,
+          "policy_type": "stochastic_escalation",
+          "baseline_panels": [
+            "base"
+          ],
+          "max_panels": 2,
+          "temperature": 0.5,
+          "base_rate": 0.5,
+          "n_stages": 2,
+          "stages": [
+            {
+              "panel": "panel0",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 0.75,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            },
+            {
+              "panel": "panel1",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 1.75,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            }
+          ]
+        },
+        {
+          "policy_id": 4,
+          "policy_type": "stochastic_escalation",
+          "baseline_panels": [
+            "base"
+          ],
+          "max_panels": 2,
+          "temperature": 0.5,
+          "base_rate": 0.5,
+          "n_stages": 2,
+          "stages": [
+            {
+              "panel": "panel0",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 1.0,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            },
+            {
+              "panel": "panel1",
+              "cost": 0,
+              "trigger": {
+                "feature": "x",
+                "feature_index": 0,
+                "op": "gt",
+                "threshold": 2.0,
+                "scale": 1,
+                "temperature": 0.5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "description": "SYNTHETIC ladders",
+    "n_policies_per_setup": 5,
+    "rollouts": 4
+  }
+}

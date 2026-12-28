@@ -1,0 +1,154 @@
+{
+  "dgp000_SYNTHETIC/n500": {
+    "plugin": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "target": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "passes": [
+      "copula",
+      "clt"
+    ],
+    "variant": "copula"
+  },
+  "dgp001_SYNTHETIC/n500": {
+    "plugin": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "target": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "passes": [
+      "copula",
+      "clt"
+    ],
+    "variant": "copula"
+  },
+  "dgp002_SYNTHETIC/n500": {
+    "plugin": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "target": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "passes": [
+      "copula",
+      "clt"
+    ],
+    "variant": "copula"
+  },
+  "dgp003_SYNTHETIC/n500": {
+    "plugin": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "target": {
+      "run": "SYNTHETIC-run",
+      "version": "SYNTHETIC-version",
+      "split": "SYNTHETIC-split",
+      "definitions": "SYNTHETIC-definitions",
+      "initial": "SYNTHETIC-initial",
+      "reward": "SYNTHETIC-reward",
+      "costs": "SYNTHETIC-costs",
+      "weighting": "SYNTHETIC-weighting",
+      "sample": "SYNTHETIC-sample",
+      "reference": "SYNTHETIC-reference"
+    },
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "passes": [
+      "copula",
+      "clt"
+    ],
+    "variant": "copula"
+  }
+}

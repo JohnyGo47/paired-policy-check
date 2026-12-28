@@ -1,0 +1,22 @@
+{
+  "dgp_id": "dgp002",
+  "dataset": "SYNTHETIC",
+  "experiment": "multistep_policies",
+  "missingness": "natural",
+  "n_train": 500,
+  "n_trains": "500",
+  "prevalence": 0.05,
+  "seed": 44,
+  "n_policies": 5,
+  "rollouts": 4,
+  "panels": "",
+  "max_panels": "",
+  "posterior_variants": "copula clt",
+  "boot": 0,
+  "K": 200,
+  "T": 1000,
+  "score": "neg_entropy",
+  "pool": 10000,
+  "model": "tabicl",
+  "n_estimators": 4
+}

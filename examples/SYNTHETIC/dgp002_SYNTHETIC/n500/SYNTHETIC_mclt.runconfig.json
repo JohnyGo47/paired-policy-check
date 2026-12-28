@@ -1,0 +1,18 @@
+{
+  "dataset_name": "SYNTHETIC",
+  "dataset": "SYNTHETIC",
+  "seed": 44,
+  "max_train": 500,
+  "max_eval": 100000,
+  "test_size": 0.2,
+  "halved_pool_split": true,
+  "nested_halved_split": true,
+  "max_pool": 10000,
+  "target_prevalence": 0.05,
+  "natural_missingness": true,
+  "query_supported_only": true,
+  "model": "tabicl",
+  "emit_plugin_samples": true,
+  "policy_file": "dgp002_SYNTHETIC/n500/policies.json",
+  "policy_setup": "SYNTHETIC"
+}

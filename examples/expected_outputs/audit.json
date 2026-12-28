@@ -1,0 +1,468 @@
+{
+  "format": "raw",
+  "leaves": [
+    {
+      "across_passes": "identical",
+      "benefit": "better",
+      "delta": "0.04",
+      "delta_high": "0.04",
+      "delta_low": "0.04",
+      "dgp": "dgp000_SYNTHETIC/n500",
+      "expected_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_plugin": [],
+      "extra_target": [],
+      "found": true,
+      "incomplete_passes": {},
+      "magnitude_vs_threshold": "above",
+      "missing_plugin": [],
+      "missing_target": [],
+      "n_eval": 250,
+      "n_train": 250,
+      "notes": [
+        "Benefit assumes a common reference for all feasible choices"
+      ],
+      "outcome": "better",
+      "pass_tops": {
+        "clt": [
+          "1"
+        ],
+        "copula": [
+          "1"
+        ]
+      },
+      "planned_size": 500,
+      "plugin_counts": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "plugin_first": "1",
+      "plugin_gap": "0.04",
+      "plugin_possible": [
+        "1"
+      ],
+      "plugin_top": [
+        "1"
+      ],
+      "pool_complete_ids": true,
+      "pool_first": "1",
+      "pool_rows": 10,
+      "pool_span": "0.052",
+      "pool_top": [
+        "1"
+      ],
+      "pool_uneven": false,
+      "pooled_display_delta": "0.04",
+      "pooled_display_switch": "yes",
+      "recorded_plugin_regret": "0.04",
+      "recorded_target_regret": "0.00",
+      "reference_span": "0.052",
+      "score": "neg_entropy",
+      "status": "conditional",
+      "switch": "yes",
+      "target_first": "0",
+      "target_gap": "0.05",
+      "target_possible": [
+        "0"
+      ],
+      "target_top": [
+        "0"
+      ],
+      "tie_mode": "unique",
+      "top_set_change": "yes",
+      "unique_change": "yes",
+      "unlinked_possible": [
+        "1"
+      ],
+      "unverified": [
+        "run",
+        "version",
+        "split",
+        "definitions",
+        "initial",
+        "reward",
+        "costs",
+        "weighting",
+        "sample",
+        "reference"
+      ],
+      "verified_reference": false
+    },
+    {
+      "across_passes": "identical",
+      "benefit": "worse",
+      "delta": "-0.02",
+      "delta_high": "-0.02",
+      "delta_low": "-0.02",
+      "dgp": "dgp001_SYNTHETIC/n500",
+      "expected_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_plugin": [],
+      "extra_target": [],
+      "found": true,
+      "incomplete_passes": {},
+      "magnitude_vs_threshold": "above",
+      "missing_plugin": [],
+      "missing_target": [],
+      "n_eval": 250,
+      "n_train": 250,
+      "notes": [
+        "Benefit assumes a common reference for all feasible choices"
+      ],
+      "outcome": "worse",
+      "pass_tops": {
+        "clt": [
+          "0"
+        ],
+        "copula": [
+          "0"
+        ]
+      },
+      "planned_size": 500,
+      "plugin_counts": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "plugin_first": "0",
+      "plugin_gap": "0.05",
+      "plugin_possible": [
+        "0"
+      ],
+      "plugin_top": [
+        "0"
+      ],
+      "pool_complete_ids": true,
+      "pool_first": "0",
+      "pool_rows": 10,
+      "pool_span": "0.048",
+      "pool_top": [
+        "0"
+      ],
+      "pool_uneven": false,
+      "pooled_display_delta": "-0.02",
+      "pooled_display_switch": "yes",
+      "recorded_plugin_regret": "0.00",
+      "recorded_target_regret": "0.02",
+      "reference_span": "0.048",
+      "score": "neg_entropy",
+      "status": "conditional",
+      "switch": "yes",
+      "target_first": "1",
+      "target_gap": "0.04",
+      "target_possible": [
+        "1"
+      ],
+      "target_top": [
+        "1"
+      ],
+      "tie_mode": "unique",
+      "top_set_change": "yes",
+      "unique_change": "yes",
+      "unlinked_possible": [
+        "0"
+      ],
+      "unverified": [
+        "run",
+        "version",
+        "split",
+        "definitions",
+        "initial",
+        "reward",
+        "costs",
+        "weighting",
+        "sample",
+        "reference"
+      ],
+      "verified_reference": false
+    },
+    {
+      "across_passes": "identical",
+      "benefit": "equal",
+      "delta": "0.00",
+      "delta_high": "0.00",
+      "delta_low": "0.00",
+      "dgp": "dgp002_SYNTHETIC/n500",
+      "expected_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_plugin": [],
+      "extra_target": [],
+      "found": true,
+      "incomplete_passes": {},
+      "magnitude_vs_threshold": "within",
+      "missing_plugin": [],
+      "missing_target": [],
+      "n_eval": 250,
+      "n_train": 250,
+      "notes": [
+        "Benefit assumes a common reference for all feasible choices"
+      ],
+      "outcome": "equal_switch",
+      "pass_tops": {
+        "clt": [
+          "2"
+        ],
+        "copula": [
+          "2"
+        ]
+      },
+      "planned_size": 500,
+      "plugin_counts": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "plugin_first": "2",
+      "plugin_gap": "0.04",
+      "plugin_possible": [
+        "2"
+      ],
+      "plugin_top": [
+        "2"
+      ],
+      "pool_complete_ids": true,
+      "pool_first": "2",
+      "pool_rows": 10,
+      "pool_span": "0.052",
+      "pool_top": [
+        "2"
+      ],
+      "pool_uneven": false,
+      "pooled_display_delta": "0.00",
+      "pooled_display_switch": "yes",
+      "recorded_plugin_regret": "0.06",
+      "recorded_target_regret": "0.06",
+      "reference_span": "0.052",
+      "score": "neg_entropy",
+      "status": "conditional",
+      "switch": "yes",
+      "target_first": "3",
+      "target_gap": "0.04",
+      "target_possible": [
+        "3"
+      ],
+      "target_top": [
+        "3"
+      ],
+      "tie_mode": "unique",
+      "top_set_change": "yes",
+      "unique_change": "yes",
+      "unlinked_possible": [
+        "2"
+      ],
+      "unverified": [
+        "run",
+        "version",
+        "split",
+        "definitions",
+        "initial",
+        "reward",
+        "costs",
+        "weighting",
+        "sample",
+        "reference"
+      ],
+      "verified_reference": false
+    },
+    {
+      "across_passes": "different_top",
+      "benefit": "equal",
+      "delta": "0",
+      "delta_high": "0",
+      "delta_low": "0",
+      "dgp": "dgp003_SYNTHETIC/n500",
+      "expected_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "extra_plugin": [],
+      "extra_target": [],
+      "found": true,
+      "incomplete_passes": {},
+      "missing_plugin": [],
+      "missing_target": [],
+      "n_eval": 250,
+      "n_train": 250,
+      "notes": [],
+      "outcome": "unchanged",
+      "pass_tops": {
+        "clt": [
+          "4"
+        ],
+        "copula": [
+          "0"
+        ]
+      },
+      "planned_size": 500,
+      "plugin_counts": {
+        "0": 2,
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2
+      },
+      "plugin_first": "0",
+      "plugin_gap": "0.05",
+      "plugin_possible": [
+        "0"
+      ],
+      "plugin_top": [
+        "0"
+      ],
+      "pool_complete_ids": true,
+      "pool_first": "4",
+      "pool_rows": 10,
+      "pool_span": "0.052",
+      "pool_top": [
+        "4"
+      ],
+      "pool_uneven": false,
+      "pooled_display_delta": "0.10",
+      "pooled_display_switch": "yes",
+      "recorded_plugin_regret": "0.00",
+      "recorded_target_regret": "0.00",
+      "reference_span": "0.052",
+      "score": "neg_entropy",
+      "status": "conditional",
+      "switch": "no",
+      "target_first": "0",
+      "target_gap": "0.05",
+      "target_possible": [
+        "0"
+      ],
+      "target_top": [
+        "0"
+      ],
+      "tie_mode": "unique",
+      "top_set_change": "no",
+      "unique_change": "no",
+      "unlinked_possible": [
+        "0",
+        "4"
+      ],
+      "unverified": [
+        "run",
+        "version",
+        "split",
+        "definitions",
+        "initial",
+        "reward",
+        "costs",
+        "weighting",
+        "sample",
+        "reference"
+      ],
+      "verified_reference": false
+    },
+    {
+      "benefit": "unknown",
+      "dgp": "dgp004_SYNTHETIC/n500",
+      "found": false,
+      "notes": [],
+      "outcome": "unresolved",
+      "reason": "Planned leaf absent",
+      "status": "insufficient",
+      "switch": "unknown"
+    }
+  ],
+  "settings": {
+    "dataset": null,
+    "estimator": null,
+    "evidence_supplied": false,
+    "gold_error": "0",
+    "loss_error": "0",
+    "ordered": false,
+    "practical": "0",
+    "propensity": null,
+    "propensity_rows": null,
+    "run_supplied": true,
+    "score_error": "0",
+    "synthetic": true,
+    "variant": "copula"
+  },
+  "stratum": [
+    "SYNTHETIC",
+    "path",
+    "hajek",
+    "trajectory"
+  ],
+  "summary": {
+    "better": 1,
+    "better_among_switches": "1/3",
+    "bounded_delta_count": 4,
+    "conditional": 4,
+    "confirmed": 0,
+    "displayed_top_ties": 0,
+    "equal_switch": 1,
+    "exact_delta_count": 4,
+    "excluded": 1,
+    "exclusions": {
+      "Planned leaf absent": 1
+    },
+    "found": 4,
+    "gain_count": 1,
+    "loss_count": 1,
+    "matched": 4,
+    "matched_bounds": [
+      "3/4",
+      "3/4"
+    ],
+    "mean_exact_delta": "0.005",
+    "mean_gain": "0.04",
+    "mean_loss": "0.02",
+    "minimum_plugin_gap": "0.04",
+    "minimum_target_gap": "0.04",
+    "planned": 5,
+    "planned_bounds": [
+      "3/5",
+      "4/5"
+    ],
+    "planned_strict_bounds": [
+      "0/5",
+      "5/5"
+    ],
+    "pool_changes_choice": 1,
+    "pool_changes_switch_count": 1,
+    "pool_comparisons": 4,
+    "same": 1,
+    "sum_delta_bounds": [
+      "0.02",
+      "0.02"
+    ],
+    "sum_exact_delta": "0.02",
+    "switch_fraction_matched": "3/4",
+    "switched_unknown_benefit": 0,
+    "switched_within_threshold": 1,
+    "switches": 3,
+    "unknown_choice": 0,
+    "unresolved": 0,
+    "worse": 1
+  },
+  "upstream": "c31b05d3c7dca3c886ea1e547524bf99e860ef05",
+  "version": "0.1.1"
+}
